@@ -1,0 +1,30 @@
+{
+  "model_type": "LinearRegression",
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "target": "MedHouseVal",
+  "target_unit": "$100,000",
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "test_mae": 0.5332001304956557,
+  "test_rmse": 0.7455813830127758,
+  "test_r2": 0.5757877060324514,
+  "feature_medians": {
+    "MedInc": 3.5458,
+    "HouseAge": 29.0,
+    "AveRooms": 5.235873651414888,
+    "AveBedrms": 1.049285568483364,
+    "Population": 1167.0,
+    "AveOccup": 2.8172397135276888,
+    "Latitude": 34.26,
+    "Longitude": -118.51
+  }
+}
